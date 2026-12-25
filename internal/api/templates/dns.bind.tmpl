@@ -1,0 +1,7 @@
+;; IPv{{.Family}} reverse names for VLAN id {{.VLAN.ID}}, tag {{.VLAN.Tag}}, {{.VLAN.Name}}
+;; Generated: {{.Generated}}
+
+{{range .Records}}{{if .Usable}}{{.Arpa}}    IN      PTR     {{.Hostname}}.
+{{else}};; {{.Address}} is left out, because its host name cannot be used in a zone
+{{end}}{{end}}
+;; END

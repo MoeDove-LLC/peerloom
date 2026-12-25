@@ -1,0 +1,22 @@
+# Switches of {{.Infrastructure.Name}} (id {{.Infrastructure.ID}})
+# Generated: {{.Generated}}
+# Define this base object yourself (register 0):
+# host {{.HostDefinition}}, for example with check_command check-host-alive
+
+{{range .Switches}}{{if not .Usable}}# Left out: {{.Name}}, because it {{if .Active}}has no management address{{else}}is not in use{{end}}
+
+{{else}}define host {
+    use                  {{$.HostDefinition}}
+    host_name            {{.Host}}
+    alias                {{.Name}}
+    address              {{.Address}}
+    _DBID                {{.ID}}
+}
+
+{{end}}{{end}}{{range .Groups}}define hostgroup {
+    hostgroup_name       {{.Name}}
+    alias                {{.Alias}}
+    members              {{join .Members ", \\\n                            "}}
+}
+
+{{end -}}

@@ -1,0 +1,21 @@
+# {{.Type.Name}} sessions on VLAN {{.VLAN.Name}} (id {{.VLAN.ID}}), IPv{{.Family}}
+# Generated: {{.Generated}}
+# Hosts come from nagios/customers for the same VLAN and protocol. Load both files.
+# Define this base object yourself (register 0):
+# service {{.ServiceDefinition}}, with check_command check_birdseye_bgp_session!$_SERVICEAPI_URL!$_SERVICEPROTOCOL
+
+{{range .Sessions}}define service {
+    use                  {{$.ServiceDefinition}}
+    host_name            {{.Host}}
+    service_description  BGP session to {{.Router.Handle}}
+    _api_url             {{.Router.URL}}
+    _protocol            {{.ProtocolName}}
+}
+
+{{end}}{{range .Groups}}define hostgroup {
+    hostgroup_name       {{.Name}}
+    alias                {{.Alias}}
+    members              {{join .Members ", \\\n                    "}}
+}
+
+{{end}}### END ###

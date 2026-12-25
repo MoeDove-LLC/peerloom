@@ -1,0 +1,30 @@
+# Member addresses on VLAN {{.VLAN.Name}} (id {{.VLAN.ID}}), IPv{{.Family}}
+# Generated: {{.Generated}}
+# Define these base objects yourself (register 0):
+# host {{.HostDefinition}}, for example with check_command check-host-alive
+# service {{.ServiceDefinition}}, shared by the two below
+# service {{.PingServiceDefinition}}, for example check_ping!250.0,20%!500.0,60%
+# service {{.PingBusyServiceDefinition}}, for example check_ping!1000.0,80%!2000.0,90%
+
+{{range .Connections}}{{if .Again}}{{else if not .Usable}}# Left out: {{.Member}}, port VLAN {{.ID}} has no active IPv{{$.Family}} session
+
+{{else}}define host {
+    use                  {{$.HostDefinition}}
+    host_name            {{.Host}}
+    alias                {{.Member}} / {{.Switch}} / {{$.VLAN.Name}}.
+    address              {{.Address}}
+{{if not .Ping}}    check_command        null
+{{end}}}
+
+{{if .Ping}}define service {
+    use                  {{if .Busy}}{{$.PingBusyServiceDefinition}}{{else}}{{$.PingServiceDefinition}}{{end}}
+    host_name            {{.Host}}
+}
+
+{{end}}{{end}}{{end}}{{range .Groups}}define hostgroup {
+    hostgroup_name       {{.Name}}
+    alias                {{.Alias}}
+    members              {{join .Members ", \\\n                    "}}
+}
+
+{{end}}### END ###

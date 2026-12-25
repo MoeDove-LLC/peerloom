@@ -1,0 +1,28 @@
+#
+# ============= BEGIN IXP MANAGER GENERATED SECTION =============
+#
+# Generated on: {{.Generated}}.
+#
+# Parameters:
+#
+#   - group:  {{.Group}}
+#   - bcrypt: {{.BCrypt}}
+#   - priv:   {{.Priv}}
+#   - users:  {{.Requested}}
+#
+{{if .LeftOut}}# Left out: {{.LeftOut}}
+#
+{{end}}
+{{range .Users}}
+user={{.Username}} {
+    member={{$.Group}}
+    login = des "{{.Hash}}"
+    # some devices still require PAP authentication
+    pap = des "{{.Hash}}"
+}
+{{end}}
+
+
+#
+# =============== END IXP MANAGER GENERATED SECTION =============
+#

@@ -1,0 +1,9 @@
+# Smokeping targets of VLAN {{.VLAN}} (id {{.VLANID}}), IPv{{.Family}}
+# Generated: {{.Generated}}
+{{range .Targets}}
+{{$.Level}} {{.Element}}
+menu = {{.Member}} (IPv{{$.Family}})
+title =  {{$.VLAN}} :: {{.Member}} via {{.Address}}
+probe = {{$.Probe}}
+host = {{.Address}}
+{{end -}}

@@ -1,0 +1,28 @@
+# BIRD daemons{{if .VLANID}} on VLAN id {{.VLANID}}{{end}}
+# Generated: {{.Generated}}
+# Define these base objects yourself (register 0):
+# host {{.HostDefinition}}, for example with check_command check-host-alive
+# service {{.ServiceDefinition}}, with check_command check_birdseye_daemon!$_HOSTAPIURL$
+
+{{range .Routers}}{{if not .Address}}# Left out: {{.Handle}}, because it has no management address
+
+{{else}}define host {
+    use                  {{$.HostDefinition}}
+    host_name            bird-{{.Handle}}
+    alias                {{.Name}}
+    address              {{.Address}}
+    _apiurl              {{.URL}}
+}
+
+define service {
+    use                  {{$.ServiceDefinition}}
+    host_name            bird-{{.Handle}}
+}
+
+{{end}}{{end}}{{range .Groups}}define hostgroup {
+    hostgroup_name       {{.Name}}
+    alias                {{.Alias}}
+    members              {{join .Members ", \\\n                            "}}
+}
+
+{{end}}### END ###
