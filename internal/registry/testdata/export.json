@@ -1,0 +1,13 @@
+{
+  "version": "0.4", "timestamp": "2026-01-01T00:00:00Z",
+  "ixp_list": [{"ixp_id": 0, "shortname": "LAN one", "name": "An Exchange"}, {"ixp_id": "1", "name": "LAN two"}, {"shortname": "without a number"}],
+  "member_list": [
+    {"asnum": 64500, "name": "Example  Net", "url": "https://example.net", "contact_email": ["a@example.net", "b@example.net", null], "contact_phone": ["+1"], "peering_policy": "open",
+      "connection_list": [{"ixp_id": 0, "state": "active", "if_list": [{"if_speed": 10000}, {"if_speed": "10000"}]}, {"ixp_id": 1, "state": "connected", "if_list": [{"if_speed": 1000}]}, {"ixp_id": 1, "state": "INACTIVE", "if_list": [{"if_speed": 100000}]}]},
+    {"asnum": 64500, "name": "Second entry", "connection_list": [{"ixp_id": 0, "if_list": [{"if_speed": 10000}]}]},
+    {"asnum": "64501", "name": "No speed", "connection_list": [{"ixp_id": 0}]},
+    {"asnum": 64502, "name": "No connections", "connection_list": null},
+    {"asnum": 64503, "name": "Older field order", "connection_list": [{"if_list": [{"switch_id": 1, "if_speed": 100}], "ixp_id": 1}, {"if_list": [{"if_speed": 5}]}, "nonsense"]},
+    {"name": "No number", "connection_list": [{"ixp_id": 0, "if_list": [{"if_speed": 10000}]}]}
+  ]
+}
