@@ -1,0 +1,83 @@
+{
+  "maps": {
+    "network": {
+      "title": "网络拓扑图",
+      "intro": "交换机之间的核心链路，颜色表示当前占用程度",
+      "empty": "还没有可以绘制的内容",
+      "emptyHint": "拓扑图显示使用中的交换机及其间的核心链路，请先添加交换机",
+      "emptyMember": "交换中心还没有录入交换机",
+      "halves": "每条线的两半分别表示该端交换机沿箭头方向发送的流量。",
+      "from": "数据时间：{{time}}",
+      "whole": "显示整张拓扑图",
+      "readable": "按正常大小显示",
+      "stale": "没有最新数据。"
+    },
+    "legend": {
+      "title": "颜色说明",
+      "below": "低于 {{share}}",
+      "between": "{{from}} 至 {{to}}",
+      "nearly": "接近满载，{{share}} 起",
+      "full": "已满，{{share}} 起",
+      "down": "链路断"
+    },
+    "state": {
+      "up": "链路通",
+      "partly": "{{up}} / {{total}} 条链路通",
+      "down": "链路断",
+      "unknown": "未检测",
+      "off": "已停用"
+    },
+    "noValues": "没有数据",
+    "table": {
+      "part": "{{all}} 中的 {{part}}",
+      "now": "当前流量",
+      "places": "机房",
+      "alone": "没有核心链路的交换机：{{names}}"
+    },
+    "move": {
+      "start": "移动交换机",
+      "hint": "拖动单台交换机或整个机房。使用键盘时，按 Tab 键选中后用方向键移动，同时按住 Shift 键可移动得更远。",
+      "one": "移动 {{name}}",
+      "automatic": "自动排列",
+      "places": "交换机的位置",
+      "mine": "你移动后的位置",
+      "theirs": "对方移动后的位置"
+    },
+    "external": {
+      "title": "外部拓扑图",
+      "intro": "由其他程序绘制、在此处以框架显示的拓扑图。Peerloom 自身也会绘制一张：",
+      "add": "添加外部拓扑图",
+      "name": "名称",
+      "nameHint": "同时显示在菜单中",
+      "url": "地址",
+      "urlHint": "拓扑图的网页或图片地址，其服务器须允许本站以框架显示",
+      "height": "高度（像素）",
+      "minRole": "谁可以查看",
+      "page": "页面",
+      "order": "菜单中的顺序",
+      "up": "上移 {{name}}",
+      "down": "下移 {{name}}",
+      "search": "搜索名称或地址",
+      "empty": "还没有外部拓扑图",
+      "emptyHint": "如果你们用其他程序（例如 PHP Weathermap）绘制拓扑图，可以在此添加",
+      "manage": "管理拓扑图",
+      "open": "在新标签页中打开",
+      "all": "全部拓扑图",
+      "blank": "此拓扑图来自其他服务器，如果没有显示，请在新标签页中打开。",
+      "blankOperator": "此拓扑图来自其他服务器。如果框架一直空白，说明该服务器不允许本站显示，或者无法访问。",
+      "missing": "这张拓扑图不存在",
+      "missingVisitor": "这张拓扑图不存在，或需要登录后查看"
+    },
+    "role": {
+      "public": "所有人，无需登录",
+      "viewer": "所有已登录用户",
+      "manager": "所有会员的管理员及运营人员",
+      "operator": "仅运营人员"
+    },
+    "field": {
+      "map_address": "请填写完整地址，例如 https://maps.example.net/ix.html",
+      "map_https": "必须以 https:// 开头，浏览器不会在本站中显示其他地址",
+      "range": "须在 100 到 5000 之间"
+    }
+  }
+}

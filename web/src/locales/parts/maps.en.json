@@ -1,0 +1,83 @@
+{
+  "maps": {
+    "network": {
+      "title": "Network map",
+      "intro": "Core links between the switches, coloured by how full they are now",
+      "empty": "Nothing to draw yet",
+      "emptyHint": "The map shows the switches in use and the core links between them. Add a switch first",
+      "emptyMember": "The exchange has not entered any switches yet",
+      "halves": "Each half of a line shows what its switch sends in the direction of the arrow.",
+      "from": "Values of {{time}}",
+      "whole": "Show the whole map",
+      "readable": "Show in readable size",
+      "stale": "There are no recent values."
+    },
+    "legend": {
+      "title": "Colours",
+      "below": "Below {{share}}",
+      "between": "{{from}} to {{to}}",
+      "nearly": "Nearly full, from {{share}}",
+      "full": "Full, from {{share}}",
+      "down": "Down"
+    },
+    "state": {
+      "up": "Up",
+      "partly": "{{up}} of {{total}} links up",
+      "down": "Down",
+      "unknown": "Not checked",
+      "off": "Disabled"
+    },
+    "noValues": "No values",
+    "table": {
+      "part": "{{part}} of {{all}}",
+      "now": "Traffic now",
+      "places": "Facilities",
+      "alone": "Switches without a core link: {{names}}"
+    },
+    "move": {
+      "start": "Move switches",
+      "hint": "Drag a switch or a whole facility. With the keyboard, choose one with Tab and move it with the arrow keys, further with Shift.",
+      "one": "Move {{name}}",
+      "automatic": "Arrange automatically",
+      "places": "Places of the switches",
+      "mine": "As you moved them",
+      "theirs": "As they moved them"
+    },
+    "external": {
+      "title": "External maps",
+      "intro": "Maps drawn by other programs, shown here in a frame. Peerloom draws one by itself:",
+      "add": "Add external map",
+      "name": "Name",
+      "nameHint": "Also in the menu",
+      "url": "Address",
+      "urlHint": "The page or picture of the map. Its server has to allow this site to show it in a frame",
+      "height": "Height in pixels",
+      "minRole": "Who may see it",
+      "page": "Page",
+      "order": "Order in the menu",
+      "up": "Move {{name}} up",
+      "down": "Move {{name}} down",
+      "search": "Search name or address",
+      "empty": "No external maps",
+      "emptyHint": "Add one if you draw maps with another program, such as PHP Weathermap",
+      "manage": "Manage maps",
+      "open": "Open in a new tab",
+      "all": "All maps",
+      "blank": "This map comes from another server. If it does not appear, open it in a new tab.",
+      "blankOperator": "This map comes from another server. If the frame stays empty, that server does not allow this site to show it, or cannot be reached.",
+      "missing": "This map does not exist",
+      "missingVisitor": "This map does not exist, or you have to sign in to see it"
+    },
+    "role": {
+      "public": "Everyone, without signing in",
+      "viewer": "Everyone who is signed in",
+      "manager": "Managers of all members and operators",
+      "operator": "Operators only"
+    },
+    "field": {
+      "map_address": "Enter a whole address such as https://maps.example.net/ix.html",
+      "map_https": "It has to start with https://. Browsers show nothing else inside this site",
+      "range": "Between 100 and 5000"
+    }
+  }
+}
