@@ -1,0 +1,30 @@
+Peerloom, management platform for Internet exchange points
+Copyright (C) 2026 MoeDove LLC and the contributors to Peerloom
+
+Peerloom is based on IXP Manager, https://github.com/inex/IXP-Manager
+Copyright (C) 2009 - 2025 Internet Neutral Exchange Association Company Limited
+By Guarantee. All Rights Reserved.
+
+Changes: IXP Manager is written in PHP. From 24 December 2026 on it was written
+anew as Peerloom, with a server in Go, an interface in TypeScript, a database
+in SQLite, and with texts and a design of its own. What it does, the data it
+takes over, and the addresses and formats that other systems rely on follow
+IXP Manager. docs/removed-addresses.md and docs/upgrade.md say what differs.
+
+Peerloom is not IXP Manager. Internet Neutral Exchange Association and the
+authors of IXP Manager neither made nor endorse it and give no support for it.
+
+Peerloom is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License as published by the Free Software
+Foundation, version 2 of the License only.
+
+Peerloom is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License, version 2,
+along with Peerloom, in the file LICENSE. If not, see
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+The libraries and fonts in Peerloom have licences and authors of their own.
+They are named in the file THIRD-PARTY-NOTICES.
