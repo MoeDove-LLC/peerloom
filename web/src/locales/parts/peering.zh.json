@@ -1,0 +1,375 @@
+{
+  "peering": {
+    "partner": "对等伙伴",
+    "all": "全部",
+    "search": "搜索名称或 ASN",
+    "contactedNo": "尚未联系",
+    "contactedYes": "联系过",
+    "vlan": "VLAN",
+    "family": "协议",
+    "exchangeStaff": "交换中心",
+    "hasNotes": "有备注",
+    "notConnected": "目前没有在用的端口",
+    "inLookup": "路由资料",
+    "inDirectory": "名录页面",
+    "manager": {
+      "title": "对等管理",
+      "intro": "在这里可以互联的所有网络，以及目前的进展",
+      "empty": "你所在的 VLAN 上还没有其他会员",
+      "emptyHint": "新会员的端口开通后会出现在这里",
+      "staff": "请打开某个会员查看对等情况",
+      "staffHint": "交换中心自己没有对等列表，每个会员页面都有“对等”标签",
+      "toMembers": "前往会员列表"
+    },
+    "unable": {
+      "associate": {
+        "title": "准会员不参与对等互联",
+        "hint": "对等管理面向在交换中心有端口的会员"
+      },
+      "left": {
+        "title": "会籍已结束",
+        "hint": "已经没有可以互联的对象"
+      },
+      "no_asn": {
+        "title": "没有登记 AS 号",
+        "hint": "请联系交换中心补充，没有 AS 号无法建立会话"
+      },
+      "no_network": {
+        "title": "还没有对等 VLAN 上的端口",
+        "hint": "端口在共享 VLAN 上分配地址后，可互联的网络就会出现在这里"
+      }
+    },
+    "column": {
+      "name": "名称",
+      "asn": "ASN",
+      "status": "状态",
+      "networks": "会话",
+      "policy": "策略",
+      "request": "上次联系"
+    },
+    "policy": {
+      "open": "开放",
+      "selective": "有选择",
+      "mandatory": "必须对等",
+      "closed": "不对外"
+    },
+    "status": {
+      "possible": "可以互联",
+      "unknown": "暂无数据",
+      "route_server": "经路由服务器",
+      "route_server_idle": "将经路由服务器互通",
+      "partial": "部分互联",
+      "peered": "已互联",
+      "declined": "已拒绝",
+      "avoid": "不要联系",
+      "apart": "没有共同 VLAN"
+    },
+    "statusHint": {
+      "possible": "最近 {{count}} 天没有发现直接会话，路由服务器也没有连通双方。",
+      "unknown": "交换中心还没有会话数据，无法判断双方是否已互联。路由服务器没有连通双方。",
+      "route_server": "双方通过路由服务器互通，最近 {{count}} 天没有发现直接会话。",
+      "route_server_only": "双方通过路由服务器互通，是否另有直接会话还无法判断。",
+      "route_server_idle": "双方都已设置使用路由服务器，等双方相应的端口都投入使用后，就会经路由服务器互通。",
+      "partial": "已有直接会话，但并非所有可以互联的地方都有，请看下面的地址。",
+      "peered": "双方共同接入的地方都有直接会话，或者你们已将对方标记为已互联。",
+      "declined": "你们已将对方标记为已拒绝。",
+      "avoid": "你们已将对方标记为不要联系。",
+      "apart": "双方已没有共同的 VLAN，因为留有记录，所以仍然显示。"
+    },
+    "cell": {
+      "session": "发现直接会话",
+      "blocked": "你们的路由服务器规则排除了对方",
+      "routeServer": "经路由服务器互通",
+      "routeServerIdle": "双方都已设置使用路由服务器，端口投入使用后即可互通",
+      "unknown": "没有会话数据",
+      "none": "没有发现会话"
+    },
+    "source": {
+      "none": "交换中心还没有采集会话数据，目前只知道谁使用路由服务器。",
+      "matrix": "交换中心还没有采集会话数据，矩阵目前只能显示双方是否经路由服务器互通。",
+      "silent": "已经有一段时间没有收到会话数据，最近的变化可能没有反映出来。上次上报：",
+      "setUp": "BGP 会话数据"
+    },
+    "addresses": "建立会话用的地址",
+    "noAddresses": "目前没有共同的 VLAN。",
+    "ours": "我方",
+    "theirs": "对方",
+    "idle": "尚未连通",
+    "lastSeen": "发现于",
+    "contact": "联系方式",
+    "contactField": {
+      "policy": "策略",
+      "peeringEmail": "对等联系邮箱",
+      "nocEmail": "NOC 邮箱",
+      "nocPhone": "NOC 电话",
+      "nocPhone24h": "非工作时间电话",
+      "nocHours": "NOC 工作时间",
+      "nocUrl": "NOC 页面",
+      "website": "网站",
+      "asSet": "AS-SET",
+      "maxPrefixes": "最大前缀数",
+      "more": "更多"
+    },
+    "contacted": "已用其他方式联系",
+    "refusal": {
+      "no_address": "对方没有提供接收对等请求的邮箱，可以试试下面的 NOC 联系方式。",
+      "avoid": "你们已将对方标记为不要联系。如需写信，请先修改下面的标记。",
+      "apart": "双方没有共同的 VLAN，无法互联。",
+      "too_soon": "一天之内已经发过请求，{{at}} 之后可以再发。",
+      "daily_limit": "你们今天发送的请求已达上限，{{at}} 之后可以继续发送。",
+      "mail_off": "服务器还没有设置邮件，无法从这里发送。可以在这里写好请求，复制正文后自行发送。"
+    },
+    "mark": {
+      "title": "你们的标记",
+      "hint": "只有你们机构和交换中心能看到",
+      "auto": "自动判断",
+      "peered": "已互联",
+      "declined": "已拒绝",
+      "avoid": "不要联系"
+    },
+    "markHint": {
+      "auto": "根据会话和路由服务器得出状态",
+      "peered": "会话已建立，但没有被检测到",
+      "declined": "对方或我方不同意互联",
+      "avoid": "不能从这里向对方发送请求"
+    },
+    "notes": {
+      "title": "备注",
+      "label": "关于对方的备注",
+      "hint": "对方看不到",
+      "save": "保存备注",
+      "none": "没有备注",
+      "takeTheirs": "采用这段内容",
+      "keepMine": "保留我的内容",
+      "emptied": "备注已被清空"
+    },
+    "history": "历史记录",
+    "noHistory": "还没有记录。",
+    "showMail": "查看邮件",
+    "event": {
+      "contacted": "用其他方式联系过",
+      "mark": "标记为“{{mark}}”",
+      "notes": "修改了备注",
+      "imported_one": "曾在旧系统中联系过 {{count}} 次",
+      "imported_other": "曾在旧系统中联系过 {{count}} 次",
+      "request": {
+        "sent": "已向 {{to}} 发送请求",
+        "sending": "发给 {{to}} 的请求正在等待发出，平台会在两天内持续尝试",
+        "copy_failed": "已向 {{to}} 发送请求，但有抄送未能送达",
+        "failed": "发给 {{to}} 的请求未能发出"
+      }
+    },
+    "request": {
+      "write": "写对等请求",
+      "subject": "主题",
+      "text": "正文",
+      "textHint": "邮件末尾会固定注明发送人和回复地址",
+      "to": "收件人",
+      "replyTo": "回复地址",
+      "noReplyTo": "没有地址，请先在账号中填写邮箱",
+      "copies": "同时抄送",
+      "language": "语言",
+      "fromOwn": "基于你们自己的模板",
+      "fromBuiltIn": "基于标准模板",
+      "preview": "预览",
+      "previewTitle": "将要发送的内容",
+      "edit": "修改",
+      "back": "返回",
+      "send": "发送",
+      "sendAgain": "再次发送",
+      "sending": "正在发送…",
+      "copyText": "复制正文",
+      "copied": "发出后请返回并点击“已用其他方式联系”，方便同事了解进展",
+      "recent": "不久前已经联系过对方：",
+      "recentHint": "短时间内重复请求可能会打扰对方。",
+      "until": "{{at}} 之后可以再发。"
+    },
+    "template": {
+      "title": "请求模板",
+      "intro": "每封对等请求都以这段文字开头，发送前仍可逐封修改",
+      "own": "你们自己的模板，由 {{name}} 修改于",
+      "builtIn": "这是标准模板，修改后就成为你们自己的模板。",
+      "hint": "如果一行里的占位符都没有内容，这一行会被省略",
+      "places": "占位符",
+      "reset": "恢复标准模板",
+      "resetSure": "删除自己的模板，改用标准模板"
+    },
+    "place": {
+      "partner": "对方名称",
+      "partner_asn": "对方 AS 号",
+      "member": "我方名称",
+      "asn": "我方 AS 号",
+      "exchange": "交换中心名称",
+      "location": "交换中心所在城市和国家",
+      "addresses": "尚未建立会话的地址对",
+      "as_set": "我方 AS-SET",
+      "max_prefixes": "我方最大前缀数",
+      "peeringdb": "我方 PeeringDB 页面",
+      "website": "我方网站",
+      "noc": "我方 NOC 联系方式",
+      "sender": "发送请求的人"
+    },
+    "matrix": {
+      "title": "对等矩阵",
+      "intro": "在这个交换中心，谁与谁交换路由",
+      "view": "显示方式",
+      "grid": "矩阵",
+      "list": "列表",
+      "legend": "图例",
+      "dot": "名称前的圆点：使用路由服务器",
+      "members_one": "{{n}} 个网络",
+      "members_other": "{{n}} 个网络",
+      "sessions_one": "{{n}} 个直接会话",
+      "sessions_other": "{{n}} 个直接会话",
+      "asOf": "统计最近 {{count}} 天，上次上报：",
+      "usesServers": "使用路由服务器",
+      "setUpForServers": "已设置使用路由服务器，端口尚未投入使用",
+      "own": "我方",
+      "direct": "直接会话",
+      "servers": "双方都使用路由服务器",
+      "idle": "双方都已设置使用路由服务器，端口投入使用后即可互通",
+      "neither": "没有发现会话",
+      "unseen": "没有数据",
+      "help": "把鼠标移到格子上，可以看到对应的两个网络。使用键盘时，用方向键移动，按 Enter 查看某个网络的全部情况。",
+      "smaller": "缩小格子",
+      "larger": "放大格子",
+      "empty": "这里没有可显示的网络",
+      "emptyHint": "这个 VLAN 上没有会员使用该协议",
+      "noVlan": "没有 VLAN 加入对等矩阵",
+      "noVlanHint": "由交换中心决定在这里显示哪些 VLAN",
+      "private": "对等矩阵仅对会员开放",
+      "privateHint": "请登录后继续",
+      "closed": "对等矩阵未对你开放",
+      "closedHint": "交换中心限制了可以查看的人员",
+      "hidden": "按照你们的对等资料设置，矩阵中不会向任何人显示你们的网络。",
+      "change": "修改"
+    },
+    "pair": {
+      "direct": "直接会话",
+      "both": "直接会话，且双方都使用路由服务器",
+      "servers": "双方都使用路由服务器",
+      "idle": "双方都已设置使用路由服务器，端口尚未投入使用",
+      "none": "没有发现会话",
+      "unknown": "没有会话数据"
+    },
+    "lookup": {
+      "title": "ASN 与前缀查询",
+      "intro": "交换中心自己的记录中与某个网络有关的信息",
+      "label": "AS 号、地址或前缀",
+      "go": "查询",
+      "hint": "结果来自本交换中心的记录，因此对没有在这里接入的网络可能了解不多",
+      "outOfService": "未投入使用",
+      "nothing": "没有相关记录",
+      "nothingAsn": "没有会员使用这个 AS 号，会员的注册数据里也没有它",
+      "nothingPrefix": "没有会员的注册数据包含这个前缀",
+      "lan": "属于交换中心的子网 {{vlan}}（{{prefix}}）。",
+      "unused": "没有登记使用它的会员。",
+      "special": {
+        "private": "这是私有 AS 号，不会出现在互联网上。",
+        "documentation": "这是保留给文档示例的 AS 号。",
+        "reserved": "这个 AS 号是保留的，不能使用。"
+      },
+      "router": {
+        "server": "交换中心的路由服务器",
+        "collector": "交换中心的路由收集器",
+        "as112": "交换中心的 AS112 服务器",
+        "other": "交换中心的路由器"
+      },
+      "noPorts": "在你可以查看的 VLAN 上没有端口。",
+      "checked": "使用，按 IRR 数据检查",
+      "unchecked": "使用，不做 IRR 检查",
+      "withoutServers": "不使用",
+      "openPort": "打开端口",
+      "registry": "注册数据",
+      "list": {
+        "prefix": "前缀",
+        "asn": "来源 AS"
+      },
+      "entries_one": "{{n}} 条",
+      "entries_other": "{{n}} 条",
+      "never": "尚未获取",
+      "stale": "已过期",
+      "noLists": "不需要，因为没有端口在路由服务器上启用 IRR 检查。",
+      "listedAsn": "可以通告它的会员",
+      "listedAsnHint": "这些会员的 AS-SET 包含这个 AS 号",
+      "listedPrefix": "注册数据包含它的会员",
+      "listedPrefixHint": "最精确的条目在前，并说明路由服务器会如何处理",
+      "more_one": "另有 {{count}} 个会员未显示",
+      "more_other": "另有 {{count}} 个会员未显示",
+      "column": {
+        "servers": "路由服务器",
+        "member": "会员",
+        "entry": "条目",
+        "verdict": "在路由服务器上",
+        "since": "列入时间"
+      },
+      "verdict": {
+        "passes": "通过 IRR 检查",
+        "not_exact": "拒绝：只允许完全一致的前缀",
+        "too_long": "拒绝：前缀太小",
+        "not_checked": "对这个会员不做 IRR 检查",
+        "no_route_servers": "会员不使用路由服务器"
+      }
+    },
+    "collectors": {
+      "title": "BGP 会话数据",
+      "intro": "从 sFlow 采样中发现的会话，对等矩阵和对等管理都以此为依据",
+      "who": "采集器",
+      "none": "还没有采集器上报数据",
+      "noneHint": "在此之前，矩阵只显示路由服务器。设置步骤见下方",
+      "lastCall": "上次上报",
+      "counts": "共上报 {{calls}} 次，采用 {{accepted}} 条，忽略 {{ignored}} 条，使用 {{name}} 的密钥",
+      "nothingUseful": "到目前为止，上报的内容都无法使用。",
+      "lastIgnored": "最近一次忽略的内容：",
+      "networks": "网络",
+      "networksHint": "最近 {{count}} 天发现的会话",
+      "noNetworks": "没有需要统计的 VLAN",
+      "noNetworksHint": "请为 VLAN 开启“对等矩阵”或“对等管理”",
+      "toVlans": "前往 VLAN",
+      "nothing": "没有发现",
+      "column": {
+        "vlan": "VLAN",
+        "sessions": "会话",
+        "lastSeen": "最近发现"
+      },
+      "setUp": "接入采集器",
+      "step1": "让交换机把 sFlow 采样发送到装有 sflowtool 和 peerloom 的机器。",
+      "step2": "创建一个 API 密钥并保存在那台机器上，只允许从那里使用。",
+      "toKeys": "API 密钥",
+      "step3": "在那台机器上运行以下命令。把 --server … 换成 --print，可以只查看结果而不发送。",
+      "docs": "服务文件和供其他采集器使用的接口说明见",
+      "reason": {
+        "invalid": "不是同一协议的一对地址",
+        "time": "超过一天，或时间在未来",
+        "unknown_address": "地址没有登记",
+        "unassigned_address": "地址没有端口使用",
+        "router": "与交换中心路由器的会话",
+        "different_vlans": "两个地址在不同的 VLAN",
+        "former_holder": "早于现使用方取得该地址的时间",
+        "vlan_not_followed": "该 VLAN 不在统计范围内",
+        "same_member": "两个地址属于同一会员",
+        "ambiguous": "多个 VLAN 都有这对地址，且标签无法区分"
+      }
+    },
+    "error": {
+      "conflict": "模板刚刚被别人修改过，现在的内容是：",
+      "notes_changed": "你编辑期间有人修改了备注，现在的内容是：",
+      "request_too_soon": "一天之内已经向对方发过请求。",
+      "request_daily_limit": "你们今天发送的请求已达上限。",
+      "request_no_address": "对方没有提供接收对等请求的邮箱。",
+      "request_avoid": "对方已被标记为不要联系。",
+      "request_apart": "双方已没有共同的 VLAN。",
+      "request_recent": "不久前刚联系过对方。",
+      "no_reply_address": "没有可用的回复地址，请在账号或对等资料中填写邮箱。",
+      "mail_off": "服务器还没有设置邮件，请联系交换中心。",
+      "mail_failed": "发给对方的邮件被拒收，请求没有送达。可以稍后再试，或改用其他方式联系。"
+    },
+    "fieldError": {
+      "placeholder": "含有这里无法识别的占位符",
+      "one_line": "只能有一行",
+      "not_yours": "只能抄送给你们自己机构的地址",
+      "asn": "AS 号无效",
+      "lookup": "请输入 AS 号、IP 地址或前缀"
+    }
+  }
+}

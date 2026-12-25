@@ -1,0 +1,375 @@
+{
+  "peering": {
+    "partner": "Partner",
+    "all": "All",
+    "search": "Search name or ASN",
+    "contactedNo": "Not asked yet",
+    "contactedYes": "Asked before",
+    "vlan": "VLAN",
+    "family": "Protocol",
+    "exchangeStaff": "the exchange",
+    "hasNotes": "Has notes",
+    "notConnected": "No port in service at the moment",
+    "inLookup": "Routing details",
+    "inDirectory": "Directory entry",
+    "manager": {
+      "title": "Peering manager",
+      "intro": "Everyone you could peer with here, and where things stand",
+      "empty": "Nobody else is on your VLANs yet",
+      "emptyHint": "New members appear here once their ports are set up",
+      "staff": "Open a member to see its peering",
+      "staffHint": "The exchange has no peering list of its own. Every member page has a Peering tab",
+      "toMembers": "Go to members"
+    },
+    "unable": {
+      "associate": {
+        "title": "Associates do not peer",
+        "hint": "The peering manager is for members with a port at the exchange"
+      },
+      "left": {
+        "title": "This membership has ended",
+        "hint": "There is nobody left to arrange peering with"
+      },
+      "no_asn": {
+        "title": "No AS number on record",
+        "hint": "Ask the exchange to add one. Partners cannot set up a session without it"
+      },
+      "no_network": {
+        "title": "No port on a peering VLAN yet",
+        "hint": "Possible partners appear here as soon as a port has an address on a shared VLAN"
+      }
+    },
+    "column": {
+      "name": "Name",
+      "asn": "ASN",
+      "status": "Status",
+      "networks": "Sessions",
+      "policy": "Policy",
+      "request": "Last asked"
+    },
+    "policy": {
+      "open": "Open",
+      "selective": "Selective",
+      "mandatory": "Mandatory",
+      "closed": "Closed"
+    },
+    "status": {
+      "possible": "Possible",
+      "unknown": "No data",
+      "route_server": "Via route servers",
+      "route_server_idle": "Set up for route servers",
+      "partial": "Partly peered",
+      "peered": "Peered",
+      "declined": "Declined",
+      "avoid": "Do not contact",
+      "apart": "No shared VLAN"
+    },
+    "statusHint": {
+      "possible": "No direct session was seen in the last {{count}} days, and the route servers do not connect you either.",
+      "unknown": "The exchange has no session data yet, so nobody can say whether you peer. The route servers do not connect you.",
+      "route_server": "You reach each other through the route servers. No direct session was seen in the last {{count}} days.",
+      "route_server_only": "You reach each other through the route servers. Nobody can say whether there is a direct session as well.",
+      "route_server_idle": "You are both set up for the route servers. You reach each other through them once both sides have such a port in service.",
+      "partial": "There is a direct session, but not everywhere you could have one. See the addresses below.",
+      "peered": "Direct sessions exist wherever both of you are connected, or you marked this partner as peered.",
+      "declined": "You marked this partner as declined.",
+      "avoid": "You marked this partner as one not to contact.",
+      "apart": "You no longer share a VLAN. The entry stays because of what you recorded."
+    },
+    "cell": {
+      "session": "Direct session seen",
+      "blocked": "Your route-server rules exclude this partner",
+      "routeServer": "Through the route servers",
+      "routeServerIdle": "Both are set up for the route servers, which works once the port is in service",
+      "unknown": "No session data",
+      "none": "No session seen"
+    },
+    "source": {
+      "none": "The exchange does not collect session data yet. Only the use of the route servers is known.",
+      "matrix": "The exchange does not collect session data yet. Until then the matrix only shows who reaches whom through the route servers.",
+      "silent": "No session data has arrived for a while, so recent changes are missing. Last report:",
+      "setUp": "BGP session data"
+    },
+    "addresses": "Addresses for a session",
+    "noAddresses": "No shared VLAN at the moment.",
+    "ours": "Ours",
+    "theirs": "Theirs",
+    "idle": "not connected yet",
+    "lastSeen": "Seen",
+    "contact": "Contact",
+    "contactField": {
+      "policy": "Policy",
+      "peeringEmail": "Peering email",
+      "nocEmail": "NOC email",
+      "nocPhone": "NOC phone",
+      "nocPhone24h": "Out of hours",
+      "nocHours": "NOC hours",
+      "nocUrl": "NOC page",
+      "website": "Website",
+      "asSet": "AS-SET",
+      "maxPrefixes": "Maximum prefixes",
+      "more": "More"
+    },
+    "contacted": "I asked another way",
+    "refusal": {
+      "no_address": "This partner has not given an address for peering requests. Try the NOC contact below.",
+      "avoid": "You marked this partner as one not to contact. Change the mark below to write to them.",
+      "apart": "You share no VLAN, so there is nothing to ask for.",
+      "too_soon": "A request went out within the last day. You can send another after {{at}}.",
+      "daily_limit": "Your organisation has reached its limit of requests for one day. The next one is possible after {{at}}.",
+      "mail_off": "This server is not set up to send mail. You can write the request here, copy the text and send it yourself."
+    },
+    "mark": {
+      "title": "Your mark",
+      "hint": "Only people at your organisation and the exchange see this",
+      "auto": "Automatic",
+      "peered": "Peered",
+      "declined": "Declined",
+      "avoid": "Do not contact"
+    },
+    "markHint": {
+      "auto": "The status follows from sessions and route servers",
+      "peered": "We have a session that was not detected",
+      "declined": "They said no, or we did",
+      "avoid": "Blocks requests from here"
+    },
+    "notes": {
+      "title": "Notes",
+      "label": "Notes about this partner",
+      "hint": "The partner does not see them",
+      "save": "Save notes",
+      "none": "No notes",
+      "takeTheirs": "Use this text",
+      "keepMine": "Keep mine",
+      "emptied": "The notes were emptied"
+    },
+    "history": "History",
+    "noHistory": "Nothing yet.",
+    "showMail": "Show the mail",
+    "event": {
+      "contacted": "Asked another way",
+      "mark": "Marked as “{{mark}}”",
+      "notes": "Notes changed",
+      "imported_one": "Asked once with the earlier system",
+      "imported_other": "Asked {{count}} times with the earlier system",
+      "request": {
+        "sent": "Request sent to {{to}}",
+        "sending": "Request to {{to}} is waiting to leave. The platform keeps trying for two days",
+        "copy_failed": "Request sent to {{to}}, but a copy could not be delivered",
+        "failed": "Request to {{to}} could not be sent"
+      }
+    },
+    "request": {
+      "write": "Write a request",
+      "subject": "Subject",
+      "text": "Message",
+      "textHint": "A line at the end always says who sent it and where replies go",
+      "to": "To",
+      "replyTo": "Replies to",
+      "noReplyTo": "No address. Add a mail address to your account first",
+      "copies": "Send a copy to",
+      "language": "Language",
+      "fromOwn": "Started from your own text",
+      "fromBuiltIn": "Started from the standard text",
+      "preview": "Preview",
+      "previewTitle": "This is what will be sent",
+      "edit": "Edit",
+      "back": "Back",
+      "send": "Send",
+      "sendAgain": "Send again",
+      "sending": "Sending…",
+      "copyText": "Copy text",
+      "copied": "Once it is sent, go back and choose \"I asked another way\", so that your colleagues know",
+      "recent": "This partner was already asked",
+      "recentHint": "A second request so soon may be unwelcome.",
+      "until": "Possible again after {{at}}."
+    },
+    "template": {
+      "title": "Request text",
+      "intro": "Every peering request starts from this text. You can still change each one",
+      "own": "Your own text, last changed by {{name}}",
+      "builtIn": "This is the standard text. Change it to make it your own.",
+      "hint": "A line is left out when its placeholders have no value",
+      "places": "Placeholders",
+      "reset": "Back to the standard text",
+      "resetSure": "Delete your text and use the standard one"
+    },
+    "place": {
+      "partner": "Name of the partner",
+      "partner_asn": "AS number of the partner",
+      "member": "Your name",
+      "asn": "Your AS number",
+      "exchange": "Name of the exchange",
+      "location": "City and country of the exchange",
+      "addresses": "Address pairs that still lack a session",
+      "as_set": "Your AS-SET",
+      "max_prefixes": "Your maximum prefixes",
+      "peeringdb": "Your PeeringDB page",
+      "website": "Your website",
+      "noc": "Your NOC contact",
+      "sender": "Person who sends the request"
+    },
+    "matrix": {
+      "title": "Peering matrix",
+      "intro": "Who exchanges routes with whom at this exchange",
+      "view": "View",
+      "grid": "Matrix",
+      "list": "List",
+      "legend": "What the marks mean",
+      "dot": "Before a name: uses the route servers",
+      "members_one": "{{n}} network",
+      "members_other": "{{n}} networks",
+      "sessions_one": "{{n}} direct session",
+      "sessions_other": "{{n}} direct sessions",
+      "asOf": "Seen in the last {{count}} days, last report",
+      "usesServers": "uses the route servers",
+      "setUpForServers": "set up for the route servers, port not in service yet",
+      "own": "You",
+      "direct": "Direct session",
+      "servers": "Both use the route servers",
+      "idle": "Both are set up for the route servers, which works once the port is in service",
+      "neither": "No session seen",
+      "unseen": "No data",
+      "help": "Point at a cell to see the two networks. With the keyboard, move with the arrow keys and press Enter for everything about a network.",
+      "smaller": "Smaller cells",
+      "larger": "Larger cells",
+      "empty": "Nobody to show here",
+      "emptyHint": "No member uses this protocol on this VLAN",
+      "noVlan": "No VLAN is part of the matrix",
+      "noVlanHint": "The exchange decides which VLANs are shown here",
+      "private": "The peering matrix is for members only",
+      "privateHint": "Sign in to continue",
+      "closed": "The peering matrix is not open to you",
+      "closedHint": "The exchange limits who may see it",
+      "hidden": "Your network is hidden from the matrix for everyone, as set in your peering details.",
+      "change": "Change"
+    },
+    "pair": {
+      "direct": "Direct session",
+      "both": "Direct session, and both use the route servers",
+      "servers": "Both use the route servers",
+      "idle": "Both are set up for the route servers, port not in service yet",
+      "none": "No session seen",
+      "unknown": "No session data"
+    },
+    "lookup": {
+      "title": "ASN and prefix lookup",
+      "intro": "What the exchange knows about a network, from its own records",
+      "label": "AS number, address or prefix",
+      "go": "Look up",
+      "hint": "The answer comes from the records of this exchange, so little may be known about networks without a connection here",
+      "outOfService": "Not in service",
+      "nothing": "Nothing on record",
+      "nothingAsn": "No member has this AS number, and no member’s registry data lists it",
+      "nothingPrefix": "No member’s registry data covers this prefix",
+      "lan": "Part of {{vlan}} ({{prefix}}), a network of the exchange.",
+      "unused": "No member is on record for it.",
+      "special": {
+        "private": "This AS number is for private use and never seen on the Internet.",
+        "documentation": "This AS number is reserved for examples in documentation.",
+        "reserved": "This AS number is reserved and cannot be used."
+      },
+      "router": {
+        "server": "Route server of the exchange",
+        "collector": "Route collector of the exchange",
+        "as112": "AS112 server of the exchange",
+        "other": "Router of the exchange"
+      },
+      "noPorts": "No port on a VLAN that you may see.",
+      "checked": "Yes, checked against IRR data",
+      "unchecked": "Yes, without IRR check",
+      "withoutServers": "Not used",
+      "openPort": "Open the port",
+      "registry": "Registry data",
+      "list": {
+        "prefix": "prefixes",
+        "asn": "origin ASNs"
+      },
+      "entries_one": "{{n}} entry",
+      "entries_other": "{{n}} entries",
+      "never": "not fetched yet",
+      "stale": "Out of date",
+      "noLists": "Not needed, because no port has an IRR check on the route servers.",
+      "listedAsn": "Members that may announce it",
+      "listedAsnHint": "Their AS-SET contains this AS number",
+      "listedPrefix": "Members whose registry data covers it",
+      "listedPrefixHint": "Most specific entry first, with what the route servers make of an announcement",
+      "more_one": "{{count}} more member is not shown",
+      "more_other": "{{count}} more members are not shown",
+      "column": {
+        "servers": "Route servers",
+        "member": "Member",
+        "entry": "Entry",
+        "verdict": "On the route servers",
+        "since": "Listed since"
+      },
+      "verdict": {
+        "passes": "Passes the IRR check",
+        "not_exact": "Rejected: only the exact prefix is allowed",
+        "too_long": "Rejected: too small a prefix",
+        "not_checked": "No IRR check for this member",
+        "no_route_servers": "Member does not use them"
+      }
+    },
+    "collectors": {
+      "title": "BGP session data",
+      "intro": "Sessions found in sFlow samples. The peering matrix and the peering manager are built from them",
+      "who": "Collectors",
+      "none": "No collector has reported yet",
+      "noneHint": "Until then the matrix shows route servers only. The steps are below",
+      "lastCall": "Last call",
+      "counts": "{{accepted}} reports accepted and {{ignored}} ignored in {{calls}} calls, with a key of {{name}}",
+      "nothingUseful": "None of its reports could be used so far.",
+      "lastIgnored": "Ignored in the last call:",
+      "networks": "Networks",
+      "networksHint": "Sessions seen in the last {{count}} days",
+      "noNetworks": "No VLAN is followed",
+      "noNetworksHint": "Switch on “peering matrix” or “peering manager” for a VLAN",
+      "toVlans": "Go to VLANs",
+      "nothing": "Nothing seen",
+      "column": {
+        "vlan": "VLAN",
+        "sessions": "Sessions",
+        "lastSeen": "Last seen"
+      },
+      "setUp": "Connect a collector",
+      "step1": "Send sFlow samples from the switches to a machine with sflowtool and peerloom.",
+      "step2": "Create an API key and store it on that machine. Allow it from there only.",
+      "toKeys": "API keys",
+      "step3": "Run this command there. Replace --server … with --print to look at the reports without sending them.",
+      "docs": "A service file and the call for other collectors are described in",
+      "reason": {
+        "invalid": "Not a pair of addresses of one protocol",
+        "time": "Older than a day, or in the future",
+        "unknown_address": "Address not on record",
+        "unassigned_address": "Address not used by any port",
+        "router": "Session with a router of the exchange",
+        "different_vlans": "Addresses on different VLANs",
+        "former_holder": "From before the address got its present holder",
+        "vlan_not_followed": "VLAN is not followed",
+        "same_member": "Both addresses belong to one member",
+        "ambiguous": "Exists on several VLANs, and the tag does not tell which"
+      }
+    },
+    "error": {
+      "conflict": "Someone else changed this text in the meantime. It now reads:",
+      "notes_changed": "Someone else changed these notes while you were writing. This is their text:",
+      "request_too_soon": "This partner was sent a request within the last day.",
+      "request_daily_limit": "Your organisation has reached its limit of requests for one day.",
+      "request_no_address": "This partner has not given an address for peering requests.",
+      "request_avoid": "This partner is marked as one not to contact.",
+      "request_apart": "You no longer share a VLAN with this partner.",
+      "request_recent": "This partner was asked not long ago.",
+      "no_reply_address": "Replies would have nowhere to go. Add a mail address to your account or to your peering details.",
+      "mail_off": "Mail is not set up on this server. Please contact the exchange.",
+      "mail_failed": "The mail to this partner was refused, so the request did not arrive. You can try again or use another way."
+    },
+    "fieldError": {
+      "placeholder": "Contains a placeholder that is not known here",
+      "one_line": "Must be a single line",
+      "not_yours": "Copies can only go to addresses of your own organisation",
+      "asn": "Not a valid AS number",
+      "lookup": "Enter an AS number, an IP address or a prefix"
+    }
+  }
+}
