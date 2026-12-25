@@ -1,0 +1,7 @@
+#!/bin/sh
+# peerloom-run COMMAND...: runs a peerloom command the way the service does, as
+# the same user and with the same settings.
+[ "$(id -u)" = 0 ] || { echo "peerloom-run needs root: sudo peerloom-run $*" >&2; exit 1; }
+set -a
+. /etc/peerloom/peerloom.env
+exec runuser -u peerloom -- /usr/local/bin/peerloom "$@"
