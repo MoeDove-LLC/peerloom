@@ -1,0 +1,124 @@
+{
+  "access": {
+    "apps": {
+      "title": "Application passwords",
+      "intro": "For systems that check passwords themselves and know no two-step sign-in, such as RADIUS, TACACS or a wiki. They open nothing here.",
+      "add": "New application password",
+      "create": "Create password",
+      "password": "Application password",
+      "empty": "No application passwords yet",
+      "emptyHint": "Create one for each system you sign in to. If one gets out, you replace only that one",
+      "created": "Created",
+      "paused": "There were several wrong passwords under your name, so checks are paused until {{time}}. If that was not you, the log of the server says where the last one came from.",
+      "uses": "Uses",
+      "usesText": "Where this password was used in the last 90 days",
+      "noUses": "Not used in the last 90 days",
+      "noUsesHint": "Uses appear here when a system asks here about the password or reports a use",
+      "usedAt": "When",
+      "usedFrom": "From",
+      "usedBy": "System",
+      "deleteTitle": "Delete the password “{{name}}”?",
+      "deleteText": "Systems that ask here for every sign-in refuse it at once. This cannot be undone.",
+      "deleteDevices": "It is the one for network devices. Without another one, you are missing in the next list for TACACS.",
+      "once": "Copy this password now",
+      "onceText": "It is shown only this once, and the dashes belong to it. If you lose it, delete it and create another.",
+      "descriptionHint": "The system you will use it for",
+      "lastDayHint": "One year at most. A mail reminds you 14 days before",
+      "refused": "Application passwords of the person are refused as well. Switches that work from a list for TACACS follow once the next list is loaded.",
+      "fixed": "The password and its last day are fixed. Create a new one to change them.",
+      "devices": "For network devices",
+      "devicesHint": "The list for a TACACS server carries this one. You can have one such password at a time",
+      "devicesMove": "Takes the place of “{{name}}”, which then no longer opens devices that work from the list",
+      "devicesExpired": "This password has expired",
+      "devicesKind": "This password came from the earlier platform in a form that a TACACS server cannot read. Create a new one",
+      "devicesTitle": "Signing in to switches and other systems",
+      "devicesText": "A server for RADIUS or TACACS can ask here about each password. A TACACS server can also work from a list with one password for each person: the one marked for network devices.",
+      "noDevices": "None of your passwords is marked for network devices, so you are missing in that list.",
+      "connect": "To check one password. The answer has status 200 only when it is right:",
+      "checkCommand": "Command that checks a password",
+      "connectList": "To fetch the users for the configuration of tac_plus:",
+      "listCommand": "Command that fetches the list",
+      "key": "Both need the API key of an operator in place of KEY. The guide docs/device-logins.md has complete examples."
+    },
+    "own": {
+      "title": "Mailing lists",
+      "intro": "Which lists of the exchange you want to get mail from",
+      "unknown": "You have not chosen yet",
+      "gone": "One of the lists is not there any more. Look at the others and save again",
+      "later": "Saving without a tick means that you do not want the list. It can take some hours until the lists follow."
+    },
+    "lists": {
+      "title": "Mailing lists",
+      "one": "Mailing list",
+      "intro": "People choose on their account page which lists they want. The mail itself is sent by Mailman or another program, which asks here who belongs on each list.",
+      "add": "Add mailing list",
+      "edit": "Edit",
+      "search": "Search mailing lists",
+      "empty": "No mailing lists yet",
+      "emptyHint": "Add the lists you already have. People then see them on their account page",
+      "name": "Name",
+      "handle": "Short name",
+      "handleHint": "For the addresses that scripts call, and the name of the list in Mailman 2. Small letters, digits, dots, dashes, plus signs and underscores. Scripts that use the former one stop working when it changes",
+      "description": "Description",
+      "descriptionHint": "What people read before they decide",
+      "address": "Address",
+      "addressHint": "Where people write to. Mailman 3 knows the list by it",
+      "archive": "Archive",
+      "archiveHint": "Address of the page with earlier messages",
+      "associates": "Open to associate members",
+      "associatesHint": "Otherwise people who belong to associate members only do not see the list",
+      "withAssociates": "Open to associate members",
+      "withoutAssociates": "Not shown to associate members",
+      "subscribers": "Subscribers",
+      "deleteHint": "Deleting removes the list here and what people chose. The list in Mailman stays as it is."
+    },
+    "mailman": {
+      "title": "Keep Mailman in step",
+      "intro": "A script on the server of Mailman learns who is on each list already, adds people who chose it and removes those who said no or may not sign in any more.",
+      "version": "Which Mailman do you run?",
+      "key": "Put the API key of an operator into /etc/peerloom/api-key on that server, readable only for the account that runs the script. Make one under",
+      "fetch": "Save the script there as /usr/local/sbin/peerloom-mailing-lists and make it executable. Fetch it again after a list was added, renamed or deleted.",
+      "download": "Download the script",
+      "cron": "Run it once with -n: it names the people it would add and remove, and changes nothing. Then run it by cron, for example four times a day, with an account that may change the lists:",
+      "cronLine": "Line for cron",
+      "other": "Another program can fetch the addresses itself. The guide docs/mailing-lists.md describes how.",
+      "noAddress": "Mailman 3 knows a list by its address. Enter one for: {{lists}}"
+    },
+    "people": {
+      "title": "People and their choice",
+      "tabs": "People by answer",
+      "search": "Search people or members",
+      "name": "Name",
+      "answer": "Choice",
+      "changed": "Chosen",
+      "empty": "Nobody"
+    },
+    "answer": {
+      "yes": "Wants the list",
+      "no": "Does not want it",
+      "unknown": "Not known",
+      "gone": "May not get it any more"
+    },
+    "tab": {
+      "all": "All",
+      "yes": "Subscribers",
+      "no": "Said no",
+      "unknown": "Not known",
+      "gone": "May not get it"
+    },
+    "tabHint": {
+      "all": "Everybody who may sign in, and what they said about this list. Only the person can change it, on the account page.",
+      "yes": "They get mail from this list. They ticked it on their account page, or were on it already when the script asked.",
+      "no": "They do not want the list. Whoever is still on it is removed.",
+      "unknown": "They never chose and were not on the list when the script last asked.",
+      "gone": "They wanted the list, but may not sign in any more or their member has left. Whoever is still on it is removed."
+    },
+    "error": {
+      "no_mailing_lists": "There are no mailing lists yet"
+    },
+    "field": {
+      "handle": "Use small letters, digits, dots, dashes, plus signs and underscores, and begin with a letter or digit",
+      "url": "Enter an address that begins with https:// or http://"
+    }
+  }
+}

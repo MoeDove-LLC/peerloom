@@ -1,0 +1,124 @@
+{
+  "access": {
+    "apps": {
+      "title": "应用密码",
+      "intro": "用于自行验证密码、又不支持两步验证的系统，例如 RADIUS、TACACS 或 wiki。它们不能用来登录本平台。",
+      "add": "新建应用密码",
+      "create": "创建密码",
+      "password": "应用密码",
+      "empty": "还没有应用密码",
+      "emptyHint": "为每个要登录的系统单独创建一个。万一泄露，只需更换这一个",
+      "created": "创建于",
+      "paused": "以你的用户名多次输错密码，验证暂停到 {{time}}。如果不是你本人操作，可以在服务器日志中查看最后一次来自哪里。",
+      "uses": "使用记录",
+      "usesText": "这个密码最近 90 天的使用情况",
+      "noUses": "最近 90 天没有使用过",
+      "noUsesHint": "系统向本平台查询或上报之后，使用记录会显示在这里",
+      "usedAt": "时间",
+      "usedFrom": "来源",
+      "usedBy": "系统",
+      "deleteTitle": "删除密码“{{name}}”？",
+      "deleteText": "逐次向本平台查询的系统会立即拒绝它。此操作无法撤销。",
+      "deleteDevices": "它是用于网络设备的密码。如果不另选一个，下一份 TACACS 名单里就没有你。",
+      "once": "现在就复制这个密码",
+      "onceText": "它只显示这一次，横线也是密码的一部分。如果丢失，请删除后重新创建。",
+      "descriptionHint": "要用在哪个系统上",
+      "lastDayHint": "最长一年，到期前 14 天会邮件提醒",
+      "refused": "对方的应用密码也会被拒绝。使用 TACACS 名单的交换机要等加载下一份名单后才会拒绝。",
+      "fixed": "密码和有效期不能修改。需要更换时，请新建一个。",
+      "devices": "用于网络设备",
+      "devicesHint": "提供给 TACACS 服务器的名单使用这个密码，每人同时只能有一个",
+      "devicesMove": "取代“{{name}}”。使用名单的设备之后不再接受原来的密码",
+      "devicesExpired": "这个密码已过期",
+      "devicesKind": "这个密码来自旧平台，其存储格式 TACACS 服务器无法读取，请新建一个",
+      "devicesTitle": "登录交换机和其他系统",
+      "devicesText": "RADIUS 或 TACACS 服务器可以逐次向本平台查询密码。TACACS 服务器也可以使用一份名单，名单里每人只有一个密码，即标记为用于网络设备的那个。",
+      "noDevices": "你还没有标记用于网络设备的密码，所以这份名单里没有你。",
+      "connect": "验证一个密码，只有正确时才返回状态码 200：",
+      "checkCommand": "验证密码的命令",
+      "connectList": "获取 tac_plus 配置中的用户部分：",
+      "listCommand": "获取名单的命令",
+      "key": "两条命令都要把 KEY 换成运营人员的 API 密钥。完整示例见指南 docs/zh-CN/device-logins.md。"
+    },
+    "own": {
+      "title": "邮件列表",
+      "intro": "选择接收交换中心哪些列表的邮件",
+      "unknown": "你还没有选择",
+      "gone": "其中一个列表已不存在。请查看其余列表后重新保存",
+      "later": "保存时没有勾选的列表视为不订阅。改动可能要过几个小时才会生效。"
+    },
+    "lists": {
+      "title": "邮件列表",
+      "one": "邮件列表",
+      "intro": "用户在账号页面选择订阅哪些列表。邮件由 Mailman 或其他程序发送，它们从这里获取每个列表的订阅者。",
+      "add": "添加邮件列表",
+      "edit": "编辑",
+      "search": "搜索邮件列表",
+      "empty": "还没有邮件列表",
+      "emptyHint": "添加你们现有的列表，之后用户会在账号页面看到它们",
+      "name": "名称",
+      "handle": "简称",
+      "handleHint": "用于脚本调用的地址，也是列表在 Mailman 2 里的名称。只能使用小写字母、数字、点、横线、加号和下划线。修改后，使用原名称的脚本会失效",
+      "description": "说明",
+      "descriptionHint": "用户选择前会看到这段说明",
+      "address": "地址",
+      "addressHint": "用户发信的地址，Mailman 3 也用它识别列表",
+      "archive": "存档",
+      "archiveHint": "可以查看以往邮件的网页地址",
+      "associates": "准会员可以订阅",
+      "associatesHint": "不勾选时，只属于准会员的用户看不到这个列表",
+      "withAssociates": "准会员可以订阅",
+      "withoutAssociates": "准会员看不到",
+      "subscribers": "订阅者",
+      "deleteHint": "删除后，这里的列表和用户的选择都会清除。Mailman 里的列表不受影响。"
+    },
+    "mailman": {
+      "title": "与 Mailman 保持同步",
+      "intro": "在 Mailman 服务器上运行的脚本会读取列表现有的订阅者，加入选择订阅的人，并移除不想订阅或已不能登录的人。",
+      "version": "你们使用哪个版本的 Mailman？",
+      "key": "把运营人员的 API 密钥写入该服务器的 /etc/peerloom/api-key，只允许运行脚本的账号读取。密钥在这里创建：",
+      "fetch": "把脚本保存为该服务器上的 /usr/local/sbin/peerloom-mailing-lists，并设为可执行。添加、重命名或删除列表后，需要重新下载。",
+      "download": "下载脚本",
+      "cron": "先加上 -n 运行一次：它只列出将加入和移除的人，不作任何改动。然后用有权修改列表的账号通过 cron 定时运行，例如每天四次：",
+      "cronLine": "cron 配置行",
+      "other": "其他程序也可以直接获取地址，方法见指南 docs/zh-CN/mailing-lists.md。",
+      "noAddress": "Mailman 3 按地址识别列表。请先填写这些列表的地址：{{lists}}"
+    },
+    "people": {
+      "title": "用户及其选择",
+      "tabs": "按选择查看用户",
+      "search": "搜索用户或会员",
+      "name": "姓名",
+      "answer": "选择",
+      "changed": "选择时间",
+      "empty": "没有符合的用户"
+    },
+    "answer": {
+      "yes": "订阅",
+      "no": "不订阅",
+      "unknown": "未知",
+      "gone": "不能再接收"
+    },
+    "tab": {
+      "all": "全部",
+      "yes": "订阅者",
+      "no": "不订阅",
+      "unknown": "未知",
+      "gone": "不能再接收"
+    },
+    "tabHint": {
+      "all": "所有可以登录的用户，以及他们对这个列表的选择。只有本人能在账号页面修改。",
+      "yes": "他们会收到这个列表的邮件：在账号页面勾选过，或脚本读取时已在列表中。",
+      "no": "他们不想订阅。仍在列表中的人会被移除。",
+      "unknown": "他们从未选择，脚本上次读取时也不在列表中。",
+      "gone": "他们订阅过，但已不能登录，或所属会员已离开。仍在列表中的人会被移除。"
+    },
+    "error": {
+      "no_mailing_lists": "还没有邮件列表"
+    },
+    "field": {
+      "handle": "只能使用小写字母、数字、点、横线、加号和下划线，并以字母或数字开头",
+      "url": "请输入以 https:// 或 http:// 开头的地址"
+    }
+  }
+}
