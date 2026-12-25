@@ -1,0 +1,229 @@
+{
+  "theme": {
+    "toggle": "切换深色或浅色"
+  },
+  "action": {
+    "retry": "重试",
+    "save": "保存",
+    "cancel": "取消",
+    "close": "关闭",
+    "delete": "删除",
+    "confirmDelete": "确认删除"
+  },
+  "nav": {
+    "main": "主导航",
+    "menu": "菜单",
+    "skip": "跳到正文",
+    "overview": "概览",
+    "members": "会员",
+    "connections": "接入",
+    "routing": "路由",
+    "peering": "对等互联",
+    "network": "网络",
+    "sites": "机房与硬件",
+    "settings": "管理",
+    "organisation": "我的机构",
+    "exchange": "交换中心",
+    "licences": "Peerloom 及其组件的许可证",
+    "closed": "已对会员关闭，只有运营人员能看到此页面",
+    "closedRules": "会员不能自己设置规则，仅在有规则对其生效时才能看到此页面"
+  },
+  "session": {
+    "title": "登录",
+    "username": "用户名",
+    "password": "密码",
+    "remember": "在这台设备上保持登录",
+    "signIn": "登录",
+    "signOut": "退出登录",
+    "codeTitle": "输入动态验证码",
+    "code": "验证码",
+    "codeHint": "打开验证器应用，输入当前的 6 位数字",
+    "verify": "验证"
+  },
+  "list": {
+    "loading": "正在加载…",
+    "pages": "分页",
+    "range": "第 {{from}}–{{to}} 条，共 {{total}} 条",
+    "previous": "上一页",
+    "next": "下一页",
+    "noMatch": "没有符合条件的结果",
+    "noMatchHint": "换个关键词试试",
+    "more": "更多",
+    "less": "收起",
+    "all": "全部",
+    "clear": "清除筛选",
+    "filters": "筛选",
+    "filtersOn": "筛选（{{count}}）",
+    "sortBy": "排序",
+    "usual": "默认顺序",
+    "up": "{{name}}，升序",
+    "down": "{{name}}，降序",
+    "select": "选择 {{name}}",
+    "selectAll": "全选"
+  },
+  "choose": {
+    "choose": "请选择…",
+    "find": "在“{{name}}”中查找",
+    "type": "输入关键词查找",
+    "more_one": "还有 {{count}} 项，继续输入可缩小范围",
+    "more_other": "还有 {{count}} 项，继续输入可缩小范围",
+    "found_one": "{{count}} 个结果",
+    "found_other": "{{count}} 个结果"
+  },
+  "unsaved": {
+    "typed": {
+      "title": "放弃填写的内容？",
+      "text": "这些内容还没有保存",
+      "stay": "继续编辑",
+      "leave": "放弃"
+    },
+    "once": {
+      "title": "已经保存好了吗？",
+      "text": "这里的内容只显示这一次，离开后无法再查看",
+      "stay": "返回",
+      "leave": "已保存好"
+    }
+  },
+  "done": {
+    "saved": "已保存：{{name}}",
+    "added": "已添加：{{name}}",
+    "deleted": "已删除：{{name}}",
+    "only": {
+      "saved": "已保存",
+      "added": "已添加",
+      "deleted": "已删除"
+    }
+  },
+  "again": {
+    "title": "重新登录",
+    "text": "登录已失效。页面内容会保留，登录后可以继续操作",
+    "acting": "你代用“{{name}}”账号的会话已结束。请先复制还需要的内容，再重新登录并重新开始代用",
+    "done": "已重新登录，请重试刚才的操作",
+    "leave": "离开此页",
+    "look": "留在此页"
+  },
+  "moved": {
+    "title": {
+      "member": "你已在另一个标签页切换到 {{member}}",
+      "own": "你正在另一个标签页代用 {{name}} 的账号",
+      "act": "你已在另一个标签页结束代用 {{name}} 的账号",
+      "signIn": "{{name}} 已在另一个标签页登录",
+      "none": "{{name}} 已在另一个标签页登录"
+    },
+    "text": "这个页面仍属于 {{before}}，现在不能保存。可以改用当前的身份，也可以切换回来",
+    "typed": "这个页面仍属于 {{before}}，刚才填写的内容还没有保存。切换回来可以接着填写，改用当前的身份则会丢失",
+    "copy": "这个页面仍属于 {{before}}，现在不能保存。离开之前，请先复制还需要的内容",
+    "who": "{{name}}（{{member}}）",
+    "goOn": "改用 {{now}}",
+    "back": {
+      "member": "切换回 {{before}}",
+      "own": "回到我的账号",
+      "act": "再次代用",
+      "signIn": "重新登录 {{name}} 的账号"
+    },
+    "done": "已回到 {{before}}，请重试刚才的操作"
+  },
+  "setUp": {
+    "title": "请先开启两步验证",
+    "text": "你的账号现在需要两步验证。设置会在新标签页打开，这里填写的内容会保留，完成后回来重试刚才的操作",
+    "go": "前往设置"
+  },
+  "page": {
+    "missing": "找不到页面"
+  },
+  "act": {
+    "for": "{{action}}：{{name}}",
+    "thenMember": "接着输入会员名称",
+    "more": "其他",
+    "assign": "分配跳线",
+    "macs": "我的端口的 MAC 地址",
+    "quarantine": "隔离测试中的端口",
+    "crossConnects": "待处理的跳线"
+  },
+  "facilities": {
+    "title": "机房",
+    "intro": "放置交换中心机柜的场所",
+    "add": "添加机房",
+    "search": "搜索机房",
+    "name": "名称",
+    "shortName": "简称",
+    "tag": "标签",
+    "tagHint": "会出现在生成的配置和图表里",
+    "address": "地址",
+    "city": "城市",
+    "country": "国家或地区",
+    "nocPhone": "NOC 电话",
+    "nocEmail": "NOC 邮箱",
+    "officePhone": "办公电话",
+    "officeEmail": "办公邮箱",
+    "peeringdbId": "PeeringDB 机房编号",
+    "notes": "备注",
+    "racks": "机柜",
+    "empty": "还没有机房",
+    "emptyHint": "先添加一个机房，之后才能登记机柜和交换机"
+  },
+  "kind": {
+    "rack": "机柜"
+  },
+  "conflict": {
+    "by": "你打开之后，{{name}} 在 {{at}} 修改了这里的内容",
+    "byExchange": "你打开之后，交换中心在 {{at}} 修改了这里的内容",
+    "at": "你打开之后，这里的内容在 {{at}} 有过修改",
+    "title": "你打开之后，这里的内容有过修改",
+    "choose": "有些字段你们都改了，请选择保存哪个值",
+    "apart": "对方的修改不涉及你编辑的内容，两边都可以保留",
+    "secret": "{{fields}}：这里不显示已保存的值。如果对方也改了，会以你的修改为准",
+    "gone": "你打开之后，这一项已被移除，你的修改无法再保存",
+    "field": "字段",
+    "theirs": "对方的",
+    "yours": "你的",
+    "unchanged": "没有修改",
+    "empty": "空",
+    "yes": "是",
+    "no": "否",
+    "keepMine": "保存我的",
+    "keepChosen": "按选择保存",
+    "useTheirs": "放弃我的，采用对方的"
+  },
+  "field": {
+    "required": "必填",
+    "too_long": "内容太长",
+    "one_line": "只能有一行，不能包含制表符等控制字符",
+    "email": "邮箱格式不正确",
+    "email_domain": "域名不完整，请填写 noc@example.net 这样的地址",
+    "country": "请从列表中选择国家或地区",
+    "taken": "已被使用",
+    "gap": "以前没有记录。新建时必填，这里可以先不填"
+  },
+  "error": {
+    "offline": "连接不上服务器，请检查网络后重试",
+    "not_found": "没有找到这个页面或记录",
+    "invalid": "有内容需要修改",
+    "internal": "服务器出错了，请稍后再试",
+    "busy": "服务器正忙着处理其他更改，这次没有保存。请稍等片刻再试",
+    "bad_credentials": "用户名或密码不正确",
+    "weak_password": "这个密码已不符合要求，请设置新密码",
+    "throttled": "登录失败次数过多，请稍后再试",
+    "throttledUntil": "密码错误次数过多，请在 {{time}} 之后再试",
+    "key_not_here": "这个地址不接受 API 密钥",
+    "too_many_requests": "来自这个地址的请求过多，请稍后再试",
+    "sign_in_busy": "现在登录的人太多，请稍等片刻再试",
+    "disabled": "这个账号已被停用",
+    "no_member": "这个账号没有关联有效的会员",
+    "bad_code": "验证码不正确",
+    "second_factor_locked": "验证码错误次数过多。可以改用恢复码，也可以请本机构的管理员或交换中心解锁",
+    "signed_out": "登录已失效，请登录后重试",
+    "member_changed": "你在另一个标签页切换了会员或账号，因此没有保存",
+    "forbidden": "你没有权限执行此操作",
+    "function_off": "交换中心没有开放此功能",
+    "in_use": "还有其他记录在使用它，暂时不能删除",
+    "second_factor_setup": "你的账号必须使用两步验证，请先完成设置",
+    "mail_off": "尚未设置邮件服务器",
+    "mail_sending": "这封邮件正在发送",
+    "mail_over": "这封邮件已发送或已取消",
+    "mail_gone": "正文已删除或链接已过期，无法再发送",
+    "member_left": "这个会员已离开交换中心",
+    "welcome_off": "欢迎邮件已在设置中关闭",
+    "conflict": "这里的内容刚刚被别人修改过，请重新打开查看最新内容"
+  }
+}

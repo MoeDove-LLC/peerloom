@@ -1,0 +1,229 @@
+{
+  "theme": {
+    "toggle": "Switch between dark and light"
+  },
+  "action": {
+    "retry": "Try again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "delete": "Delete",
+    "confirmDelete": "Confirm delete"
+  },
+  "nav": {
+    "main": "Main",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "overview": "Overview",
+    "members": "Members",
+    "connections": "Connections",
+    "routing": "Routing",
+    "peering": "Peering",
+    "network": "Network",
+    "sites": "Sites and hardware",
+    "settings": "Administration",
+    "organisation": "My organisation",
+    "exchange": "The exchange",
+    "licences": "Licences of Peerloom and its parts",
+    "closed": "Switched off for members, so only operators see this page",
+    "closedRules": "Members cannot set rules here themselves. They see this page only while rules for them are in effect"
+  },
+  "session": {
+    "title": "Sign in",
+    "username": "Username",
+    "password": "Password",
+    "remember": "Stay signed in on this device",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "codeTitle": "Enter your code",
+    "code": "Code",
+    "codeHint": "Open your authenticator app and type the current 6 digits",
+    "verify": "Verify"
+  },
+  "list": {
+    "loading": "Loading…",
+    "pages": "Pages",
+    "range": "{{from}}–{{to}} of {{total}}",
+    "previous": "Previous",
+    "next": "Next",
+    "noMatch": "Nothing matches",
+    "noMatchHint": "Try a different search",
+    "more": "More",
+    "less": "Less",
+    "all": "All",
+    "clear": "Clear filters",
+    "filters": "Filters",
+    "filtersOn": "Filters: {{count}} on",
+    "sortBy": "Sort by",
+    "usual": "Usual order",
+    "up": "{{name}}, ascending",
+    "down": "{{name}}, descending",
+    "select": "Select {{name}}",
+    "selectAll": "Select all"
+  },
+  "choose": {
+    "choose": "Choose…",
+    "find": "Find in {{name}}",
+    "type": "Type to search",
+    "more_one": "{{count}} more. Keep typing to narrow the list",
+    "more_other": "{{count}} more. Keep typing to narrow the list",
+    "found_one": "{{count}} result",
+    "found_other": "{{count}} results"
+  },
+  "unsaved": {
+    "typed": {
+      "title": "Discard what you entered?",
+      "text": "It has not been saved yet",
+      "stay": "Keep editing",
+      "leave": "Discard"
+    },
+    "once": {
+      "title": "Have you saved this?",
+      "text": "It is shown only now and cannot be shown again",
+      "stay": "Go back",
+      "leave": "I have saved it"
+    }
+  },
+  "done": {
+    "saved": "{{name}} saved",
+    "added": "{{name}} added",
+    "deleted": "{{name}} deleted",
+    "only": {
+      "saved": "Saved",
+      "added": "Added",
+      "deleted": "Deleted"
+    }
+  },
+  "again": {
+    "title": "Sign in again",
+    "text": "Your session has ended. This page stays as it is, and you can go on after signing in",
+    "acting": "The session in which you acted for {{name}} has ended. Copy what you still need before you sign in and start again",
+    "done": "Signed in again. Repeat your last step",
+    "leave": "Leave this page",
+    "look": "Stay on this page"
+  },
+  "moved": {
+    "title": {
+      "member": "You switched to {{member}} in another tab",
+      "own": "You are using the account of {{name}} in another tab",
+      "act": "You stopped using the account of {{name}} in another tab",
+      "signIn": "{{name}} signed in in another tab",
+      "none": "{{name}} signed in in another tab"
+    },
+    "text": "This page still belongs to {{before}}, so nothing can be saved on it now. Go on as the new one, or go back",
+    "typed": "This page still belongs to {{before}}, and what you entered is not saved. It stays when you go back and is lost when you go on",
+    "copy": "This page still belongs to {{before}}, so nothing can be saved on it now. Copy what you still need before you go on",
+    "who": "{{name}} ({{member}})",
+    "goOn": "Go on as {{now}}",
+    "back": {
+      "member": "Switch back to {{before}}",
+      "own": "Back to my account",
+      "act": "Use the account again",
+      "signIn": "Sign in as {{name}} again"
+    },
+    "done": "Back to {{before}}. Repeat your last step"
+  },
+  "setUp": {
+    "title": "Set up two-step sign-in first",
+    "text": "Your account needs it now. The set-up opens in a new tab, and what you entered here stays. Come back afterwards and repeat your last step",
+    "go": "Set it up"
+  },
+  "page": {
+    "missing": "Page not found"
+  },
+  "act": {
+    "for": "{{action}}: {{name}}",
+    "thenMember": "Then type a member",
+    "more": "More",
+    "assign": "Assign cross-connect",
+    "macs": "MAC addresses of my ports",
+    "quarantine": "Ports in quarantine",
+    "crossConnects": "Cross-connects that need work"
+  },
+  "facilities": {
+    "title": "Facilities",
+    "intro": "Buildings where the exchange has racks",
+    "add": "Add facility",
+    "search": "Search facilities",
+    "name": "Name",
+    "shortName": "Short name",
+    "tag": "Tag",
+    "tagHint": "Appears in generated configs and graphs",
+    "address": "Address",
+    "city": "City",
+    "country": "Country",
+    "nocPhone": "NOC phone",
+    "nocEmail": "NOC email",
+    "officePhone": "Office phone",
+    "officeEmail": "Office email",
+    "peeringdbId": "PeeringDB facility ID",
+    "notes": "Notes",
+    "racks": "Racks",
+    "empty": "No facilities yet",
+    "emptyHint": "Add one first. Racks and switches are placed in a facility"
+  },
+  "kind": {
+    "rack": "Rack"
+  },
+  "conflict": {
+    "by": "{{name}} changed this on {{at}}, after you opened it",
+    "byExchange": "The exchange changed this on {{at}}, after you opened it",
+    "at": "This was changed on {{at}}, after you opened it",
+    "title": "This was changed after you opened it",
+    "choose": "You both changed some of the same fields. Choose which values to save",
+    "apart": "Their change does not touch what you edited, so both can stay",
+    "secret": "{{fields}}: saved values are not shown here. If the other person changed it too, your change replaces theirs",
+    "gone": "This was removed after you opened it, so your changes can no longer be saved",
+    "field": "Field",
+    "theirs": "Theirs",
+    "yours": "Yours",
+    "unchanged": "Not changed",
+    "empty": "Empty",
+    "yes": "Yes",
+    "no": "No",
+    "keepMine": "Save mine",
+    "keepChosen": "Save as chosen",
+    "useTheirs": "Discard mine and take theirs"
+  },
+  "field": {
+    "required": "Required",
+    "too_long": "Too long",
+    "one_line": "Must be a single line without tabs or other control characters",
+    "email": "Not a valid email address",
+    "email_domain": "The domain is not complete. Use an address such as noc@example.net",
+    "country": "Choose a country from the list",
+    "taken": "Already in use",
+    "gap": "Never recorded. New records need this, but this one can be saved without it"
+  },
+  "error": {
+    "offline": "The server cannot be reached. Check your connection and try again",
+    "not_found": "That page or record could not be found",
+    "invalid": "Something needs attention",
+    "internal": "Something went wrong on the server. Try again shortly",
+    "busy": "The server is busy with other changes and saved nothing. Try again in a moment",
+    "bad_credentials": "Wrong username or password",
+    "weak_password": "This password does not meet the rules any more. Choose a new one",
+    "throttled": "Too many failed sign-ins. Try again later",
+    "throttledUntil": "Too many wrong passwords. Try again at {{time}}",
+    "key_not_here": "API keys do not work at this address",
+    "too_many_requests": "Too many requests from this address. Try again later",
+    "sign_in_busy": "Too many people are signing in right now. Try again in a moment",
+    "disabled": "This account is blocked",
+    "no_member": "This account is not linked to an active member",
+    "bad_code": "That code is not valid",
+    "second_factor_locked": "Too many wrong codes. Use a recovery code, or ask a manager of your organisation or the exchange to unlock the account",
+    "signed_out": "You were signed out. Sign in, then try again",
+    "member_changed": "You switched to another member or account in another tab, so nothing was saved",
+    "forbidden": "You do not have permission to do that",
+    "function_off": "The exchange has switched this function off",
+    "in_use": "Other records still use this, so it cannot be deleted yet",
+    "second_factor_setup": "Your account needs two-step sign-in. Set it up to continue",
+    "mail_off": "No mail server is set up yet",
+    "mail_sending": "This message is being sent right now",
+    "mail_over": "This message was already sent or cancelled",
+    "mail_gone": "This message can no longer be sent, because its text was deleted or its link has expired",
+    "member_left": "This member has left the exchange",
+    "welcome_off": "Welcome mail is switched off in the settings",
+    "conflict": "Someone else changed this in the meantime. Open it again to see the current state"
+  }
+}
