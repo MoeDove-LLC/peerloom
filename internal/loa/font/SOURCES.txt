@@ -1,0 +1,13 @@
+Fonts embedded in letters of authority. Both are licensed under the SIL Open
+Font License 1.1, which allows bundling with software and embedding in
+documents. The files are unmodified and only compressed with gzip.
+
+NotoSans-Regular.ttf.gz
+  Copyright 2022 The Noto Project Authors. Licence: OFL-NotoSans.txt
+  npm package @expo-google-fonts/noto-sans 0.4.2, 400Regular/NotoSans_400Regular.ttf
+  sha256 of the font: fe8c022f48d8dd29f17b744d16f9346f4357e16f7d4f7be58b000ae7c291b614
+
+NotoSansSC-Regular.ttf.gz
+  Copyright 2014-2021 Adobe, with Reserved Font Name 'Source'. Licence: OFL-NotoSansSC.txt
+  npm package @expo-google-fonts/noto-sans-sc 0.4.4, 400Regular/NotoSansSC_400Regular.ttf
+  sha256 of the font: d45f67f0a7c0ca3f256950777ce6a61cc7ce5f9696d02900cbbaac25f8aa7d16
