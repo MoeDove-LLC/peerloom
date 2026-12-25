@@ -1,0 +1,66 @@
+{
+  "notices": {
+    "title": "Notices and links",
+    "intro": "What your exchange tells people on the pages of Peerloom, and its own links in the menu",
+    "from": "Notice from {{name}}",
+    "list": "Notices",
+    "listHint": "A place without a text shows nothing",
+    "page": "Place",
+    "text": "Text",
+    "state": "State",
+    "changed": "Last changed",
+    "shown": "Shown",
+    "off": "Switched off",
+    "none": "No text",
+    "unseen": "No member sees it",
+    "unseenWhy": {
+      "rules": "Members have no page with filter rules at the moment, so none of them sees this text.",
+      "macs": "Members cannot change MAC addresses at the moment, so nobody sees this text."
+    },
+    "unseenGo": {
+      "rules": "Open it to them under Routing settings",
+      "macs": "Allow it under Port rules"
+    },
+    "place": {
+      "home": "Home page of members",
+      "signIn": "Sign-in page",
+      "rules": "Route server rules",
+      "macs": "MAC addresses",
+      "footer": "Footer"
+    },
+    "where": {
+      "home": "At the top of the first page that members see after signing in",
+      "signIn": "Above the sign-in form, where everybody can read it. A long text can be scrolled",
+      "rules": "Above the filter rules of a member. Say here when changes take effect",
+      "macs": "On the page of a port, for members who may change its MAC addresses",
+      "footer": "One line below every page, where everybody can read it"
+    },
+    "show": "Show this text",
+    "showHint": "Switch it off to keep a text without showing it",
+    "preview": "Preview",
+    "oneIsEnough": "One language is enough. Readers of the other one see the same text",
+    "links": {
+      "title": "Links",
+      "list": "Links in the menu",
+      "listHint": "They stand in the menu under “Links”. Visitors find those for everyone at the top of the page",
+      "add": "Add link",
+      "empty": "No links yet",
+      "emptyHint": "Add what your members and colleagues need often, such as your website, a wiki or a status page",
+      "label": "Name",
+      "labelEn": "Name in English",
+      "labelZh": "Name in Chinese",
+      "url": "Address",
+      "urlHint": "A website, a page here such as /documents, or a mail address such as mailto:noc@example.net",
+      "who": "Who sees it",
+      "order": "Order",
+      "up": "Move {{name}} up",
+      "down": "Move {{name}} down",
+      "newTab": "opens in a new tab"
+    },
+    "field": {
+      "one_language": "Fill in at least one language",
+      "link": "Not an address that a link can lead to"
+    },
+    "act": "Write a notice for members"
+  }
+}
