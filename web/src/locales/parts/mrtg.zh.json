@@ -1,0 +1,28 @@
+{
+  "mrtg": {
+    "title": "继续使用 MRTG 时",
+    "about": "Peerloom 自己测量流量。如果同时还在运行 MRTG，它的配置由 Peerloom 生成。以下两项请照抄 MRTG 现在使用的配置，否则 MRTG 会另建新文件，旧图表就此中断",
+    "check": "MRTG 配置",
+    "open": "打开配置",
+    "secret": "脚本获取的配置中含有交换机的 SNMP 团体名，请存放在只有 MRTG 能读取的位置。在这里打开时不会显示团体名",
+    "address": "供脚本使用的地址，需要运营人员的 API 密钥",
+    "guide": "指南 docs/zh-CN/mrtg.md 中有现成的脚本，并说明如何与正在使用的配置比较",
+    "holds_one": "MRTG 将测量 {{count}} 个端口",
+    "holds_other": "MRTG 将测量 {{count}} 个端口",
+    "none": "还没有可测量的已连通端口",
+    "noneHint": "MRTG 只测量已启用、已打开轮询并设置了 SNMP 团体名的交换机上的端口",
+    "left": "以下内容未写入，因为只要有一个目标无法读取，MRTG 就不会启动：",
+    "port": "端口",
+    "why": "原因",
+    "whole": "{{name}} 的全部端口",
+    "reason": {
+      "no_community": "交换机没有设置 SNMP 团体名",
+      "credential": "无法读取已保存的 SNMP 团体名，请重新输入",
+      "community": "SNMP 团体名含有 MRTG 无法识别的字符，例如换行或末尾的反斜杠，请为交换机换一个",
+      "host": "交换机的主机名既不是域名也不是地址，请更正",
+      "no_index": "交换机没有报告这个端口：它是手动添加的，或者已从交换机上消失",
+      "no_name": "交换机没有给出端口名称（ifName）",
+      "name": "交换机给出的端口名称（ifName）含有 MRTG 无法识别的字符"
+    }
+  }
+}

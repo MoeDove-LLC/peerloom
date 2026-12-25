@@ -1,0 +1,28 @@
+{
+  "mrtg": {
+    "title": "If you keep MRTG",
+    "about": "Peerloom measures traffic by itself. If MRTG runs beside it, Peerloom writes the configuration for it. Take both values from the configuration that MRTG uses now. With others, it begins new files and the older graphs stop",
+    "check": "Configuration for MRTG",
+    "open": "Open the configuration",
+    "secret": "Scripts get the configuration with the SNMP communities of the switches, so it belongs where only MRTG can read it. Opened here, it does not show them",
+    "address": "Address for a script, which needs an API key of an operator",
+    "guide": "The guide docs/mrtg.md has such a script, and says how to compare with the configuration in use",
+    "holds_one": "MRTG is told to measure {{count}} port",
+    "holds_other": "MRTG is told to measure {{count}} ports",
+    "none": "No connected port to measure yet",
+    "noneHint": "MRTG gets the ports of active switches that are polled and have an SNMP community",
+    "left": "Left out, because MRTG does not start when it cannot read one of its targets:",
+    "port": "Port",
+    "why": "Why",
+    "whole": "{{name}}, all ports",
+    "reason": {
+      "no_community": "The switch has no SNMP community",
+      "credential": "The stored SNMP community cannot be read. Enter it again",
+      "community": "The SNMP community holds a character that MRTG cannot read, such as a line break or a backslash at the end. Give the switch another one",
+      "host": "The host name of the switch is neither a name nor an address. Correct it",
+      "no_index": "The switch does not report the port. It was entered by hand, or is gone from the switch",
+      "no_name": "The switch gives no name (ifName) for the port",
+      "name": "The name the switch gives the port (ifName) holds a character that MRTG cannot read"
+    }
+  }
+}
